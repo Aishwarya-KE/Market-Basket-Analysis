@@ -1,4 +1,3 @@
-# Market-Basket-Analysis
 # 🛒 Market Basket Analysis & Recommendation System
 
 ## 📌 Overview

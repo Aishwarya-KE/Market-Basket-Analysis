@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+env/
+
+aisles.csv
+orders.csv
+order_products__prior.csv
+products.csv
+departments.csv
